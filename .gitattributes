@@ -1,0 +1,5 @@
+# Finales de línea consistentes entre Windows, macOS y Linux
+* text=auto
+/mvnw text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf

@@ -1,0 +1,10 @@
+# Perfil mysql (por defecto). Base de datos MySQL 8 local (Laragon, XAMPP o MySQL Installer).
+# La base levelup_gamer se crea sola la primera vez (createDatabaseIfNotExist=true).
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:levelup_gamer}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 10
+# Hibernate detecta solo el dialecto de MySQL a partir de la conexión (no hace falta declararlo).

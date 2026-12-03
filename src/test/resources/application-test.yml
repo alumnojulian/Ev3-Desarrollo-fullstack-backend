@@ -1,0 +1,13 @@
+# Perfil de pruebas: H2 en memoria, independiente de MySQL.
+spring:
+  datasource:
+    url: jdbc:h2:mem:levelup-test;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+logging:
+  level:
+    cl.duoc.levelup: WARN
